@@ -23,6 +23,8 @@ Welcome to the official documentation for the GKI Kernel Auto-Build Project.
 * **👉 进入页面：[BUG 反馈须知](https://github.com/zzh20188/GKI_KernelSU_SUSFS/wiki/BUG%E5%8F%8D%E9%A6%88-BUG-report)**
   > **提交 Issue 前必读：** 本仓库仅负责自动构建。在反馈问题前，请务必阅读此页面，了解哪些是构建问题，哪些是上游代码问题。
 
+### 5. 其他
+ > [救砖](https://github.com/zzh20188/GKI_KernelSU_SUSFS/wiki/%E6%95%91%E6%8F%B4---Rescue) 和 [技巧](https://github.com/zzh20188/GKI_KernelSU_SUSFS/wiki/%E5%85%B6%E4%BB%96%E6%8A%80%E5%B7%A7---Other-Tips)
 ---
 
 ## 🇺🇸 English Documentation
@@ -42,3 +44,6 @@ Welcome to the official documentation for the GKI Kernel Auto-Build Project.
 ### 4. Bug Report
 * **👉 Go to Page: [Bug Report Policy](https://github.com/zzh20188/GKI_KernelSU_SUSFS/wiki/BUG%E5%8F%8D%E9%A6%88-BUG-report)**
   > **Read Before Posting:** This repository is for automated builds only. Please read this to understand the scope of support (Build issues vs. Upstream code issues).
+
+### 5. Others
+> [Unbrick](https://github.com/zzh20188/GKI_KernelSU_SUSFS/wiki/%E6%95%91%E6%8F%B4---Rescue) and [Tips](https://github.com/zzh20188/GKI_KernelSU_SUSFS/wiki/%E5%85%B6%E4%BB%96%E6%8A%80%E5%B7%A7---Other-Tips)
