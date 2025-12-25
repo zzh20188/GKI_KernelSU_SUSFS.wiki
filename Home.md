@@ -1,7 +1,6 @@
 # GKI Kernel Auto-Build Project
 
-欢迎来到 GKI 内核自动构建项目的官方文档。
-Welcome to the official documentation for the GKI Kernel Auto-Build Project.
+欢迎来到 GKI_KernelSU_SUSFS 项目的官方文档。 Welcome to the official documentation for the GKI_KernelSU_SUSFS Project.
 
 ---
 
