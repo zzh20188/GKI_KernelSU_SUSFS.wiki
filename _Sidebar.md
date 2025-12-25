@@ -1,23 +1,44 @@
-# 📖 文档目录
+# GKI Kernel Auto-Build Project
 
-## 🚀 快速开始
-* [项目主页](Home)
-* [安装指南](Installation)
-* [快速上手 (Quick Start)](Quick-Start)
+欢迎来到 GKI 内核自动构建项目的官方文档。
+Welcome to the official documentation for the GKI Kernel Auto-Build Project.
 
-## 📘 使用手册
-* [[核心概念]]
-* [[配置说明]]
-* [[常用命令]]
-* [高级用法](Advanced-Usage)
+---
 
-## 🛠️ API 开发文档
-* [[API 接口概览]]
-* [[数据模型]]
-* [[错误代码对照表]]
+## 🇨🇳 中文文档
 
-## 🤝 社区与支持
-* [常见问题 (FAQ)](FAQ)
-* [贡献指南](Contributing)
-* [更新日志](Changelog)
-* [联系我们](Contact)
+### 1. 下载前必读
+* **👉 进入页面：[如何选择版本](https://github.com/zzh20188/GKI_KernelSU_SUSFS/wiki/%E5%A6%82%E4%BD%95%E9%80%89%E6%8B%A9-How-choose)**
+  > **重要提醒：** 很多新手因为看错了版本导致无法开机。不要看手机设置里的安卓版本，请点击这里查看如何正确匹配内核文件名。
+
+### 2. 功能列表
+* **👉 进入页面：[支持的功能 / Features](https://github.com/zzh20188/GKI_KernelSU_SUSFS/wiki/%E6%94%AF%E6%8C%81%E7%9A%84%E5%8A%9F%E8%83%BD---Features)**
+  > **包含组件：** 查看本仓库构建的内核集成了哪些功能（如 KernelSU, SUSFS, ZRAM 算法等）以及相关的开发者致谢。
+
+### 3. 故障排查
+* **👉 进入页面：[无限重启 (Bootloop)](https://github.com/zzh20188/GKI_KernelSU_SUSFS/wiki/%E6%97%A0%E9%99%90%E9%87%8D%E5%90%AF(bootloop))**
+  > **救砖指南：** 如果刷入内核后遇到无法开机、卡 Logo 或无限重启的情况，请阅读此页面的解决方案。
+
+### 4. 问题反馈
+* **👉 进入页面：[BUG 反馈须知](https://github.com/zzh20188/GKI_KernelSU_SUSFS/wiki/BUG%E5%8F%8D%E9%A6%88-BUG-report)**
+  > **提交 Issue 前必读：** 本仓库仅负责自动构建。在反馈问题前，请务必阅读此页面，了解哪些是构建问题，哪些是上游代码问题。
+
+---
+
+## 🇺🇸 English Documentation
+
+### 1. Must Read: Before You Download
+* **👉 Go to Page: [How to Choose](https://github.com/zzh20188/GKI_KernelSU_SUSFS/wiki/%E5%A6%82%E4%BD%95%E9%80%89%E6%8B%A9-How-choose)**
+  > **Critical Step:** Many users encounter bootloops because they check the wrong android version. Do not rely on your phone settings. Read this to match the correct kernel filename.
+
+### 2. Features List
+* **👉 Go to Page: [Features](https://github.com/zzh20188/GKI_KernelSU_SUSFS/wiki/%E6%94%AF%E6%8C%81%E7%9A%84%E5%8A%9F%E8%83%BD---Features)**
+  > **What's Inside:** Check which components (KernelSU, SUSFS, ZRAM algorithms, etc.) are included in these builds and view the credits.
+
+### 3. Troubleshooting
+* **👉 Go to Page: [Bootloop / Stuck on Logo](https://github.com/zzh20188/GKI_KernelSU_SUSFS/wiki/%E6%97%A0%E9%99%90%E9%87%8D%E5%90%AF(bootloop))**
+  > **Rescue Guide:** If your device is stuck in a bootloop or hangs at the logo after flashing, check this page for solutions.
+
+### 4. Bug Report
+* **👉 Go to Page: [Bug Report Policy](https://github.com/zzh20188/GKI_KernelSU_SUSFS/wiki/BUG%E5%8F%8D%E9%A6%88-BUG-report)**
+  > **Read Before Posting:** This repository is for automated builds only. Please read this to understand the scope of support (Build issues vs. Upstream code issues).
