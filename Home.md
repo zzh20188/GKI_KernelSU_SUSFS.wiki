@@ -24,6 +24,19 @@
 
 ### 5. 其他
  > [救砖](https://github.com/zzh20188/GKI_KernelSU_SUSFS/wiki/%E6%95%91%E6%8F%B4---Rescue) 和 [技巧](https://github.com/zzh20188/GKI_KernelSU_SUSFS/wiki/%E5%85%B6%E4%BB%96%E6%8A%80%E5%B7%A7---Other-Tips)
+### 6. 进阶
+* 如果你想了解如何自己集成KSU，构建内核，或者相关方面的系统知识
+* 以下是我个人的学习路线，整理好你的心态，最多一周你也能入门！
+> 1. **kernelsu官方网站：** https://kernelsu.org/
+> 2. **sukisu官方网站：** https://sukisu.org/
+> 3. **谷歌构建指南：** https://source.android.com/docs/setup/build/building-kernels
+> 4. **KSU作者教你构建非GKI内核：** [上集](https://www.bilibili.com/video/BV1ge4y1G7Dy?spm_id_from=333.788.videopod.sections&vd_source=9c7b09fd7053730effa6fb41563293b3)+[下集](https://www.bilibili.com/video/BV1aD4y1p7BZ?spm_id_from=333.788.videopod.sections&vd_source=9c7b09fd7053730effa6fb41563293b3) **视频教程** + [作者总结](https://www.bilibili.com/opus/744611105856290825)
+> 5. **本仓库代码：** 通过理解本仓库的构建流程，整理你的构建思路
+> https://github.com/zzh20188/GKI_KernelSU_SUSFS/blob/dev/.github/workflows/gki-kernel.yml
+> 6. **搜索github的GKI构建项目** :这些项目大多使用Action的工作流，一般是配套了自己的编译链工具+make指令，而非本项目靠AOSP清单的配套编译链与脚本
+> 7. **一加的构建方法:** 实际上与GKI内核类似，现在统称为OKI.
+>  7.1. 使用一加清单配套的编译脚本（慢），或者自己配套clang+gcc（快）。
+>  7.2. 最大的区别就是路径，其余类似GKI内核
 ---
 
 ## 🇺🇸 English Documentation
