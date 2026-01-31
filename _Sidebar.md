@@ -23,7 +23,11 @@ Welcome to the official documentation for the GKI_KernelSU_SUSFS Project.
 * **👉 进入页面：[BUG 反馈须知](https://github.com/zzh20188/GKI_KernelSU_SUSFS/wiki/BUG%E5%8F%8D%E9%A6%88-BUG-report)**
   > **提交 Issue 前必读：** 本仓库仅负责自动构建。在反馈问题前，请务必阅读此页面，了解哪些是构建问题，哪些是上游代码问题。
 
-### 5. 其他
+### 5. 自定义编译
+* **👉 进入页面：[Fork 与自定义编译指南](https://github.com/zzh20188/GKI_KernelSU_SUSFS/wiki/Fork%E4%B8%8E%E8%87%AA%E5%AE%9A%E4%B9%89%E7%BC%96%E8%AF%91%E6%8C%87%E5%8D%97)**
+  > **动手实践：** 学习如何 Fork 本仓库并使用 GitHub Actions 自动构建属于自己的内核，支持自定义配置和补丁。
+
+### 6. 其他
  > [救砖](https://github.com/zzh20188/GKI_KernelSU_SUSFS/wiki/%E6%95%91%E6%8F%B4---Rescue) 和 [技巧](https://github.com/zzh20188/GKI_KernelSU_SUSFS/wiki/%E5%85%B6%E4%BB%96%E6%8A%80%E5%B7%A7---Other-Tips)
 ---
 
