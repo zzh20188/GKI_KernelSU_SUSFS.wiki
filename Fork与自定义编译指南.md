@@ -114,7 +114,7 @@ Screenshot 7: Select the correct workflow.
 3. 这些参数需要从下面这个网站中查找：  
    You can find these parameter values on the following website:
 
-   `https://zzh20188.github.io/GKI_KernelSU_SUSFS/`
+   https://zzh20188.github.io/GKI_KernelSU_SUSFS/
 
 4. 例如，以 `6.6.66` 为例，你可以先在网站中找到对应信息，再把相关参数填写到工作流中。  
    For example, if you want to build the version for `6.6.66`, first find the matching information on the website, then fill those values into the workflow inputs.
@@ -157,3 +157,17 @@ Screenshot 11: Download the artifacts at the bottom of the workflow run page.
 <img alt="Artifacts download area" src="https://github.com/user-attachments/assets/6657c803-948d-45b8-a9ec-4c46974f1d9f" />
 
 [查看原图 / View full image](https://github.com/user-attachments/assets/6657c803-948d-45b8-a9ec-4c46974f1d9f)
+
+## 5. 同步项目 / Synchronized updates
+<img alt="Artifacts download area" src="https://github.com/user-attachments/assets/0b138f44-d046-4c6f-ac8b-ab1ce78e0fa0" />
+
+------
+
+一旦仓库有更新，你可以更新项目，防止进度落后无法使用
+
+千万别点旁边的**Compare**
+
+-----
+
+Once the repository has updates, you can update the project to prevent falling behind and becoming unusable.
+Do not click the **Compare** button next to it.
