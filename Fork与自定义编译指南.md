@@ -144,6 +144,14 @@ Screenshot 10: Fill the workflow inputs with the values from the website.
 [查看原图 / View full image](https://github.com/user-attachments/assets/28dc0698-9361-466c-9b45-5b891c3040e3)
 
 
+<img alt="Run Workflow" src="https://github.com/user-attachments/assets/e2a66363-5160-4fd2-86eb-dc2f80bf3ef2" />
+
+
+***填写好参数就可以点击“Run workflow”进行自动构建了***
+
+
+***After filling in the parameters, you can click “Run workflow” to initiate the automated build.***
+
 ---
 
 ## 4. 下载产物 / Download the Artifacts
